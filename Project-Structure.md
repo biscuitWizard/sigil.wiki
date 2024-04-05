@@ -33,7 +33,6 @@ For more information on Pinia and how it's used within our Vuex stores, visit th
 * [[Home]]
 * [[Project Structure]]
 * [[Lambda Functions Wiki Page|Lambda Functions]]
-* [[Vue Components Documentation]]
 
 ## See Also 
 
