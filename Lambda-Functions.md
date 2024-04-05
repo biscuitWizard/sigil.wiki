@@ -25,7 +25,7 @@ Deploying a Lambda function involves zipping the function's directory, including
 
 ## Linking to Project Structure
 
-The Lambda functions in this project are integrated with other components such as the Vue.js frontend and are triggered by specific events or API requests. For details on how these functions interact with other parts of the project, refer to the [Project Structure](Project Structure) page.
+The Lambda functions in this project are integrated with other components such as the Vue.js frontend and are triggered by specific events or API requests. For details on how these functions interact with other parts of the project, refer to the [[Project Structure]] page.
 
 ## Additional Resources
 
